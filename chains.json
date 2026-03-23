@@ -58,23 +58,23 @@
       },
       {
         "name": "masternode-2",
-        "url": "https://rpc-masternode2.savitrinetwork.com",
-        "fallback": "http://104.248.30.23:8546"
+        "url": "http://104.248.30.23:8546",
+        "fallback": "http://rpc-masternode2.savitrinetwork.com:8546"
       },
       {
         "name": "masternode-3",
-        "url": "https://rpc-masternode3.savitrinetwork.com",
-        "fallback": "http://46.101.225.192:8567"
+        "url": "http://46.101.225.192:8567",
+        "fallback": "http://rpc-masternode3.savitrinetwork.com:8567"
       },
       {
         "name": "masternode-4",
-        "url": "https://rpc-masternode4.savitrinetwork.com",
-        "fallback": "http://167.172.109.240:8568"
+        "url": "http://167.172.109.240:8568",
+        "fallback": "http://rpc-masternode4.savitrinetwork.com:8568"
       },
       {
         "name": "masternode-5",
-        "url": "https://rpc-masternode5.savitrinetwork.com",
-        "fallback": "http://46.101.127.201:8569"
+        "url": "http://46.101.127.201:8569",
+        "fallback": "http://rpc-masternode5.savitrinetwork.com:8569"
       }
     ]
   }
