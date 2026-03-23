@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "chainId": "savitri-mainnet",
+  "updated": "2026-03-23",
+  "endpoints": {
+    "lightnodes": [
+      {
+        "name": "lightnode-1",
+        "url": "https://rpc-lightnode1.savitrinetwork.com",
+        "fallback": "http://157.230.125.150:8566"
+      },
+      {
+        "name": "lightnode-2",
+        "url": "https://rpc-lightnode2.savitrinetwork.com",
+        "fallback": "http://157.230.125.150:8547"
+      },
+      {
+        "name": "lightnode-3",
+        "url": "https://rpc-lightnode3.savitrinetwork.com",
+        "fallback": "http://104.248.30.23:8548"
+      },
+      {
+        "name": "lightnode-4",
+        "url": "https://rpc-lightnode4.savitrinetwork.com",
+        "fallback": "http://104.248.30.23:8549"
+      },
+      {
+        "name": "lightnode-5",
+        "url": "https://rpc-lightnode5.savitrinetwork.com",
+        "fallback": "http://46.101.225.192:8549"
+      },
+      {
+        "name": "lightnode-6",
+        "url": "https://rpc-lightnode6.savitrinetwork.com",
+        "fallback": "http://167.172.109.240:8551"
+      },
+      {
+        "name": "lightnode-7",
+        "url": "https://rpc-lightnode7.savitrinetwork.com",
+        "fallback": "http://167.172.109.240:8552"
+      },
+      {
+        "name": "lightnode-8",
+        "url": "https://rpc-lightnode8.savitrinetwork.com",
+        "fallback": "http://46.101.127.201:8553"
+      },
+      {
+        "name": "lightnode-9",
+        "url": "https://rpc-lightnode9.savitrinetwork.com",
+        "fallback": "http://46.101.127.201:8554"
+      }
+    ],
+    "masternodes": [
+      {
+        "name": "masternode-1",
+        "url": "https://rpc-masternode1.savitrinetwork.com",
+        "fallback": "http://157.230.125.150:8545"
+      },
+      {
+        "name": "masternode-2",
+        "url": "https://rpc-masternode2.savitrinetwork.com",
+        "fallback": "http://104.248.30.23:8546"
+      },
+      {
+        "name": "masternode-3",
+        "url": "https://rpc-masternode3.savitrinetwork.com",
+        "fallback": "http://46.101.225.192:8567"
+      },
+      {
+        "name": "masternode-4",
+        "url": "https://rpc-masternode4.savitrinetwork.com",
+        "fallback": "http://167.172.109.240:8568"
+      },
+      {
+        "name": "masternode-5",
+        "url": "https://rpc-masternode5.savitrinetwork.com",
+        "fallback": "http://46.101.127.201:8569"
+      }
+    ]
+  }
+}
